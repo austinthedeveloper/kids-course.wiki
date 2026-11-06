@@ -22,4 +22,4 @@ Decisions only the owner can make. Each is an issue: answer it there, update the
 
 [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89) gates Azure provisioning, which waits until M5 because development stays local until then.
 
-M0 scaffolding, types, fixtures and the canvas spike are not blocked by any question.
+Two other owner actions aren't questions but do block work: the real-device check ([SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17)) and the storage decisions ([EN-007 (#18)](https://github.com/austinthedeveloper/kids-course/issues/18)).

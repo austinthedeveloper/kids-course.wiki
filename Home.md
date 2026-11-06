@@ -2,7 +2,7 @@
 
 An adult-directed planner for at-home movement courses. A parent draws the room they actually have, lists the gear they actually own, picks an age band and a goal, and gets a course that fits, with station-by-station setup and play instructions. Courses can be edited, saved, replayed and printed.
 
-> **Status: planning, pre-implementation.** No application code exists yet. The plan, backlog and decisions are in place; work starts at milestone M0.
+> **Status: early implementation (M0).** The app shell, core geometry and validators, and a room-drawing prototype exist and run locally. Rooms can't be saved and courses can't be generated yet. Nothing is deployed; hosting arrives in M5.
 
 > **Not a safety certification.** The app produces plans that *pass the app's layout checks*. An adult must inspect the room, the equipment and the child's readiness, and supervise play throughout. See [Safety](Safety).
 

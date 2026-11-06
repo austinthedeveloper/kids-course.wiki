@@ -2,7 +2,7 @@
 
 Sources: [`docs/planning/MILESTONES.md`](https://github.com/austinthedeveloper/kids-course/blob/main/docs/planning/MILESTONES.md), [`docs/planning/ROADMAP.md`](https://github.com/austinthedeveloper/kids-course/blob/main/docs/planning/ROADMAP.md). Live status: [milestones](https://github.com/austinthedeveloper/kids-course/milestones) and the [project board](https://github.com/users/austinthedeveloper/projects/6).
 
-No dates are committed. Milestones are worked in order; each has a demo and an exit gate, and a checklist item is ticked only after its tests and demo criteria pass.
+**Current position: finishing M0.** No dates are committed. Milestones are worked in order; each has a demo and an exit gate, and a checklist item is ticked only after its tests and demo criteria pass.
 
 ## Release sequence
 

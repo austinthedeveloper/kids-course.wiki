@@ -15,10 +15,10 @@ Every story ships **unit tests** for its logic and error states and **Playwright
 
 ## Unit tests
 
-- One runner (Vitest or Jest, chosen in M0) plus a property-based testing library.
+- Vitest through Angular's builder, plus fast-check for property tests.
 - Tests sit next to the code. Core modules are tested without Angular, a browser or IndexedDB.
 - Fixtures are imported by name from a shared module.
-- Coverage is reported in CI; thresholds for core modules are set from a measured baseline, not guessed.
+- Coverage is reported in CI. Core modules have enforced floors, set from a measured baseline: 95% statements, 90% branches, 100% functions, 95% lines.
 - `.skip` and `.only` fail CI.
 
 Set up by [EN-001 (#11)](https://github.com/austinthedeveloper/kids-course/issues/11) and [EN-036 (#93)](https://github.com/austinthedeveloper/kids-course/issues/93).

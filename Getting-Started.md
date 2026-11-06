@@ -4,7 +4,28 @@ For people and coding agents picking up work. The binding instructions for agent
 
 ## Current state
 
-The repository holds documentation only. There is no application scaffold yet, so there are no install or run commands. The first story, [US-001 (#10)](https://github.com/austinthedeveloper/kids-course/issues/10), creates the workspace and fills in the README's local-development section.
+M0 is nearly done: the workspace, app shell, tests, CI, domain types, validators, fixtures and a canvas prototype are on `main`. Two M0 items are still open: the real-device check for the prototype ([SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17)) and the storage decisions ([EN-007 (#18)](https://github.com/austinthedeveloper/kids-course/issues/18)).
+
+## Run it locally
+
+You need Node 22 (`.nvmrc`; an unsupported version fails on install).
+
+```bash
+nvm use
+npm ci
+npx playwright install chromium
+npm start
+```
+
+The app runs at http://localhost:4200, and the room prototype is at `/spaces`.
+
+| Task | Command |
+| --- | --- |
+| Unit and property tests | `npm test` |
+| Unit tests with coverage | `npm run test:coverage` |
+| End-to-end tests | `npm run e2e` |
+| Lint, boundaries, skipped-test and copy-claims checks | `npm run lint` |
+| Everything CI runs | `npm run check` |
 
 ## Read first, in this order
 
@@ -14,15 +35,13 @@ The repository holds documentation only. There is no application scaffold yet, s
 4. [`docs/architecture/GENERATOR.md`](https://github.com/austinthedeveloper/kids-course/blob/main/docs/architecture/GENERATOR.md)
 5. [`docs/planning/MILESTONES.md`](https://github.com/austinthedeveloper/kids-course/blob/main/docs/planning/MILESTONES.md)
 
-## First sprint
+## What's next
 
-1. Workspace scaffold ([US-001 (#10)](https://github.com/austinthedeveloper/kids-course/issues/10)), then tests and CI ([EN-001 (#11)](https://github.com/austinthedeveloper/kids-course/issues/11)) and unit test conventions ([EN-036 (#93)](https://github.com/austinthedeveloper/kids-course/issues/93)).
-2. Domain types and validators ([EN-003 (#13)](https://github.com/austinthedeveloper/kids-course/issues/13), [EN-004 (#14)](https://github.com/austinthedeveloper/kids-course/issues/14)).
-3. Fixture rooms, including the L-shape with a fixed couch ([EN-005 (#15)](https://github.com/austinthedeveloper/kids-course/issues/15)).
-4. Canvas prototype on touch devices ([SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17)).
-5. Persistence decision and ADR status ([EN-007 (#18)](https://github.com/austinthedeveloper/kids-course/issues/18)).
-
-Answering [Q-01 (#20)](https://github.com/austinthedeveloper/kids-course/issues/20), [Q-02 (#21)](https://github.com/austinthedeveloper/kids-course/issues/21), [Q-03 (#22)](https://github.com/austinthedeveloper/kids-course/issues/22), [Q-04 (#23)](https://github.com/austinthedeveloper/kids-course/issues/23) and [Q-09 (#24)](https://github.com/austinthedeveloper/kids-course/issues/24) during this sprint unblocks M1.
+| Needed | Unblocks |
+| --- | --- |
+| Try `/spaces` on a real phone and tablet ([SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17)) | The room editor ([EN-013 (#34)](https://github.com/austinthedeveloper/kids-course/issues/34)) |
+| Accept or change the storage decisions ([EN-007 (#18)](https://github.com/austinthedeveloper/kids-course/issues/18)) | Storage ([EN-011 (#29)](https://github.com/austinthedeveloper/kids-course/issues/29)), then the Playwright harness ([EN-037 (#94)](https://github.com/austinthedeveloper/kids-course/issues/94)) |
+| Answer [Q-01 (#20)](https://github.com/austinthedeveloper/kids-course/issues/20), [Q-02 (#21)](https://github.com/austinthedeveloper/kids-course/issues/21), [Q-03 (#22)](https://github.com/austinthedeveloper/kids-course/issues/22), [Q-04 (#23)](https://github.com/austinthedeveloper/kids-course/issues/23) and [Q-09 (#24)](https://github.com/austinthedeveloper/kids-course/issues/24) | The equipment and activity catalog (M1) |
 
 ## Working rules
 

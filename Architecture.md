@@ -10,13 +10,13 @@ Local-first, responsive, testable, deterministic, modular and safe by constructi
 
 | Concern | Choice |
 | --- | --- |
-| Application | Angular + strict TypeScript |
-| Room drawing | Konva.js, confirmed by a touch prototype first ([SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17)) |
+| Application | Angular 22 + strict TypeScript, Node 22 |
+| Room drawing | Konva.js used directly; prototype on `main`, real-device check pending ([SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17)) |
 | Geometry | Pure TypeScript module: transforms, polygon validation, clearance, containment, intersection |
 | Generation | Pure TypeScript module: template filtering, placement, routing, scoring, seeded randomness |
-| Storage | IndexedDB behind a typed repository; localStorage for tiny preferences only |
-| Tests | Unit and property tests, Playwright end-to-end |
-| Hosting | Static files on Azure, deployed by GitHub Actions |
+| Storage | Not built yet. Proposed: IndexedDB through `idb` behind a typed repository, localStorage for tiny preferences only ([EN-007 (#18)](https://github.com/austinthedeveloper/kids-course/issues/18)) |
+| Tests | Vitest and fast-check, Playwright end-to-end |
+| Hosting | Static files on Azure, deployed by GitHub Actions (planned for M5) |
 | Backend / AI | None in MVP |
 
 ## Modules
@@ -31,6 +31,8 @@ src/app/
   core/
     domain/       types, schemas, IDs, units
     geometry/     polygons, transforms, clearances, routing
+    validation/   room, obstacle, footprint and inventory validators
+    fixtures/     named test and sample data
     generator/    templates, placement, scoring
     persistence/  IndexedDB, migrations, import/export
     safety/       policy validation and review metadata
@@ -39,7 +41,7 @@ src/app/
     drawing/      canvas/editor components
 ```
 
-This is a sketch; folders are created when first needed. Core modules must not import Angular, the canvas library, the DOM or persistence ([EN-002 (#12)](https://github.com/austinthedeveloper/kids-course/issues/12)).
+This is a sketch; folders are created when first needed. ESLint enforces the boundaries: pure core modules can't import Angular, RxJS, the canvas library, features or persistence, can't use the DOM, storage or network, and can't call `Math.random`. Inside core, dependencies run one way: `domain` → `geometry` → `validation` ([EN-002 (#12)](https://github.com/austinthedeveloper/kids-course/issues/12)).
 
 ## Data flow
 

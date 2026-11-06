@@ -36,7 +36,7 @@ IDs are stable and never reused. Titles start with the ID.
 
 ## Backlog snapshot
 
-Snapshot taken 2026-11-05; GitHub is live. Sizes are rough planning estimates.
+Snapshot taken 2026-11-05, listing all items whether open or closed. GitHub has live status. Sizes are rough planning estimates.
 
 ### M0 — Repository and architecture foundation
 
