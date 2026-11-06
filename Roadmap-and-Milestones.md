@@ -20,7 +20,7 @@ No dates are committed. Milestones are worked in order; each has a demo and an e
 ### [M0 — Repository and architecture foundation](https://github.com/austinthedeveloper/kids-course/milestone/1)
 
 - **Goal:** reproducible local app and test setup; shared conventions.
-- **Demo:** starts locally, CI green, sample room visible.
+- **Demo:** starts locally, CI green, sample room visible at the deployed Azure URL.
 - **Exit gate:** clean setup, automated smoke test and domain type tests pass.
 - **Tracking:** [Epic M0 (#1)](https://github.com/austinthedeveloper/kids-course/issues/1), 14 issues
 
