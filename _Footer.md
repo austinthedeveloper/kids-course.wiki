@@ -1,0 +1,1 @@
+Planning aid, not a safety certification: generated plans need adult inspection and supervision. Source of truth: [repository docs](https://github.com/austinthedeveloper/kids-course/tree/main/docs) · [issues](https://github.com/austinthedeveloper/kids-course/issues) · [project board](https://github.com/users/austinthedeveloper/projects/6)
