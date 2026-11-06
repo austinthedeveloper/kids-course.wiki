@@ -14,11 +14,12 @@ Decisions only the owner can make. Each is an issue: answer it there, update the
 | [Q-07 (#42)](https://github.com/austinthedeveloper/kids-course/issues/42): Is course flow one-direction only at launch, or are loops allowed? | M3 | [EN-019 (#50)](https://github.com/austinthedeveloper/kids-course/issues/50) |
 | [Q-06 (#57)](https://github.com/austinthedeveloper/kids-course/issues/57): Is print required for the first alpha, and does MVP need a black-and-white mode? | M4 | [US-015 (#65)](https://github.com/austinthedeveloper/kids-course/issues/65) |
 | [Q-08 (#58)](https://github.com/austinthedeveloper/kids-course/issues/58): Are setup instructions primarily read on a phone or on a larger screen? | M4 | [US-029 (#67)](https://github.com/austinthedeveloper/kids-course/issues/67) |
-| [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89): Confirm Azure hosting details: service, subscription, pipeline tool and domain | M0 | [EN-033 (#90)](https://github.com/austinthedeveloper/kids-course/issues/90) |
+| [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89): Confirm Azure hosting details: service, subscription, pipeline tool and domain | M5 | [EN-033 (#90)](https://github.com/austinthedeveloper/kids-course/issues/90) |
 
 ## Most urgent
 
-- [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89) gates Azure provisioning in M0.
 - [Q-01 (#20)](https://github.com/austinthedeveloper/kids-course/issues/20), [Q-02 (#21)](https://github.com/austinthedeveloper/kids-course/issues/21), [Q-03 (#22)](https://github.com/austinthedeveloper/kids-course/issues/22), [Q-04 (#23)](https://github.com/austinthedeveloper/kids-course/issues/23) and [Q-09 (#24)](https://github.com/austinthedeveloper/kids-course/issues/24) gate the equipment and activity catalog in M1. Three of them (activities and reviewer, age bands, clearance values) are safety decisions that need informed human review.
+
+[Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89) gates Azure provisioning, which waits until M5 because development stays local until then.
 
 M0 scaffolding, types, fixtures and the canvas spike are not blocked by any question.

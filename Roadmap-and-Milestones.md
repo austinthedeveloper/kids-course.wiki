@@ -8,11 +8,11 @@ No dates are committed. Milestones are worked in order; each has a demo and an e
 
 | Stage | Outcome |
 | --- | --- |
-| Foundations (M0) | Running app and domain contracts, deployed to Azure on every merge |
+| Foundations (M0) | Running app and domain contracts |
 | Describe reality (M1–M2) | Inventory and an irregular-room editor |
 | Solve layout (M3) | A verified feasible course, or reasons it cannot be made |
 | Use it at home (M4) | Instructions, editing, locking, saved courses |
-| Beta/release (M5) | A reliable, accessible, practical MVP |
+| Beta/release (M5) | A reliable, accessible, practical MVP, hosted on Azure |
 | Improve (M6+) | Less rearranging, themes, optional assistance; driven by user evidence |
 
 ## MVP milestones
@@ -20,16 +20,16 @@ No dates are committed. Milestones are worked in order; each has a demo and an e
 ### [M0 — Repository and architecture foundation](https://github.com/austinthedeveloper/kids-course/milestone/1)
 
 - **Goal:** reproducible local app and test setup; shared conventions.
-- **Demo:** starts locally, CI green, sample room visible at the deployed Azure URL.
+- **Demo:** starts locally, CI green, sample room visible.
 - **Exit gate:** clean setup, automated smoke test and domain type tests pass.
-- **Tracking:** [Epic M0 (#1)](https://github.com/austinthedeveloper/kids-course/issues/1), 14 issues
+- **Tracking:** [Epic M0 (#1)](https://github.com/austinthedeveloper/kids-course/issues/1), 11 issues
 
 ### [M1 — Equipment inventory + approved activity catalog](https://github.com/austinthedeveloper/kids-course/milestone/2)
 
 - **Goal:** parents can accurately describe what they own.
 - **Demo:** configure a realistic household inventory and reload unchanged.
 - **Exit gate:** no unspecified dimension silently becomes zero; only approved activities can be selected.
-- **Tracking:** [Epic M1 (#2)](https://github.com/austinthedeveloper/kids-course/issues/2), 17 issues
+- **Tracking:** [Epic M1 (#2)](https://github.com/austinthedeveloper/kids-course/issues/2), 16 issues
 
 ### [M2 — Top-down room editor](https://github.com/austinthedeveloper/kids-course/milestone/3)
 
@@ -55,9 +55,9 @@ No dates are committed. Milestones are worked in order; each has a demo and an e
 ### [M5 — MVP stabilization and release](https://github.com/austinthedeveloper/kids-course/milestone/6)
 
 - **Goal:** reliable, accessible, practical MVP.
-- **Demo:** fresh install through saved course on phone/tablet.
+- **Demo:** fresh install through saved course on phone/tablet, from the deployed site.
 - **Exit gate:** agreed beta quality gate reached; no critical safety defects.
-- **Tracking:** [Epic M5 (#6)](https://github.com/austinthedeveloper/kids-course/issues/6), 8 issues
+- **Tracking:** [Epic M5 (#6)](https://github.com/austinthedeveloper/kids-course/issues/6), 12 issues
 
 ## After MVP (not commitments)
 

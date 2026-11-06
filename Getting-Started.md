@@ -21,7 +21,6 @@ The repository holds documentation only. There is no application scaffold yet, s
 3. Fixture rooms, including the L-shape with a fixed couch ([EN-005 (#15)](https://github.com/austinthedeveloper/kids-course/issues/15)).
 4. Canvas prototype on touch devices ([SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17)).
 5. Persistence decision and ADR status ([EN-007 (#18)](https://github.com/austinthedeveloper/kids-course/issues/18)).
-6. Azure hosting and automatic deployment of `main` ([EN-033 (#90)](https://github.com/austinthedeveloper/kids-course/issues/90), [EN-034 (#91)](https://github.com/austinthedeveloper/kids-course/issues/91)), once [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89) is answered.
 
 Answering [Q-01 (#20)](https://github.com/austinthedeveloper/kids-course/issues/20), [Q-02 (#21)](https://github.com/austinthedeveloper/kids-course/issues/21), [Q-03 (#22)](https://github.com/austinthedeveloper/kids-course/issues/22), [Q-04 (#23)](https://github.com/austinthedeveloper/kids-course/issues/23) and [Q-09 (#24)](https://github.com/austinthedeveloper/kids-course/issues/24) during this sprint unblocks M1.
 

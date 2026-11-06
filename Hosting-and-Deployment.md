@@ -2,7 +2,7 @@
 
 Source: [`docs/architecture/DEPLOYMENT.md`](https://github.com/austinthedeveloper/kids-course/blob/main/docs/architecture/DEPLOYMENT.md). Decision: [`docs/decisions/ADR-0004-AZURE-STATIC-HOSTING.md`](https://github.com/austinthedeveloper/kids-course/blob/main/docs/decisions/ADR-0004-AZURE-STATIC-HOSTING.md).
 
-> **Status: planned.** Nothing is provisioned yet. Hosting on Azure with automated pipelines is decided; the specific service, subscription, pipeline tool and domain are confirmed in [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89).
+> **Status: planned for M5.** Nothing is provisioned yet, and development stays local until then. Hosting on Azure with automated pipelines is decided; the specific service, subscription, pipeline tool and domain are confirmed in [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89).
 
 ## What is hosted
 
@@ -45,6 +45,7 @@ Deep links fall back to the app; hashed assets are cached long-term and the entr
 
 | Milestone | Work |
 | --- | --- |
-| M0 | Provision hosting as code ([EN-033 (#90)](https://github.com/austinthedeveloper/kids-course/issues/90)); deploy `main` automatically ([EN-034 (#91)](https://github.com/austinthedeveloper/kids-course/issues/91)) |
-| M1 | Preview per pull request ([EN-035 (#92)](https://github.com/austinthedeveloper/kids-course/issues/92)) |
-| M5 | Gated, versioned production releases with rollback ([EN-041 (#98)](https://github.com/austinthedeveloper/kids-course/issues/98)); hosting hardening ([EN-042 (#99)](https://github.com/austinthedeveloper/kids-course/issues/99)) |
+| M0–M4 | Local development; CI verifies every push and pull request, and nothing deploys |
+| M5 | Provision hosting as code ([EN-033 (#90)](https://github.com/austinthedeveloper/kids-course/issues/90)), deploy `main` automatically ([EN-034 (#91)](https://github.com/austinthedeveloper/kids-course/issues/91)), preview per pull request ([EN-035 (#92)](https://github.com/austinthedeveloper/kids-course/issues/92)), gated releases with rollback ([EN-041 (#98)](https://github.com/austinthedeveloper/kids-course/issues/98)), hosting hardening ([EN-042 (#99)](https://github.com/austinthedeveloper/kids-course/issues/99)) |
+
+This can be pulled forward at any time, because the app has no dependency on hosting.

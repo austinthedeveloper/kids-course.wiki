@@ -54,9 +54,6 @@ Snapshot taken 2026-11-05; GitHub is live. Sizes are rough planning estimates.
 | [SP-001 (#17)](https://github.com/austinthedeveloper/kids-course/issues/17) | P0 | M | Spike: canvas library prototype — drag, zoom and rotate on touch |
 | [EN-007 (#18)](https://github.com/austinthedeveloper/kids-course/issues/18) | P0 | S | Decide persistence adapter and schema-validation approach; settle ADR-0001 and ADR-0003 |
 | [Q-05 (#19)](https://github.com/austinthedeveloper/kids-course/issues/19) | P0 | XS | Must the MVP work fully offline after first load? |
-| [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89) | P0 | XS | Confirm Azure hosting details: service, subscription, pipeline tool and domain |
-| [EN-033 (#90)](https://github.com/austinthedeveloper/kids-course/issues/90) | P0 | M | Provision Azure static hosting as infrastructure-as-code |
-| [EN-034 (#91)](https://github.com/austinthedeveloper/kids-course/issues/91) | P0 | M | Continuous deployment of main to Azure |
 | [EN-036 (#93)](https://github.com/austinthedeveloper/kids-course/issues/93) | P0 | S | Unit test conventions and coverage reporting for core modules |
 
 ### M1 — Equipment inventory + approved activity catalog
@@ -79,7 +76,6 @@ Snapshot taken 2026-11-05; GitHub is live. Sizes are rough planning estimates.
 | [US-003 (#31)](https://github.com/austinthedeveloper/kids-course/issues/31) | P0 | S | See activity restrictions for my gear |
 | [US-022 (#32)](https://github.com/austinthedeveloper/kids-course/issues/32) | P0 | S | Get started from an empty inventory with a sample gear set |
 | [EN-012 (#33)](https://github.com/austinthedeveloper/kids-course/issues/33) | P0 | S | Automated guard against "safe" / "certified" claims in copy and templates |
-| [EN-035 (#92)](https://github.com/austinthedeveloper/kids-course/issues/92) | P0 | S | Preview deployment for every pull request |
 | [EN-037 (#94)](https://github.com/austinthedeveloper/kids-course/issues/94) | P0 | M | Playwright foundation: device projects, data seeding, traces and accessibility checks |
 | [EN-038 (#95)](https://github.com/austinthedeveloper/kids-course/issues/95) | P0 | S | End-to-end tests: equipment inventory flows |
 
@@ -157,6 +153,10 @@ Snapshot taken 2026-11-05; GitHub is live. Sizes are rough planning estimates.
 | [EN-030 (#76)](https://github.com/austinthedeveloper/kids-course/issues/76) | P0 | M | Accessibility audit and verification of all claims and warnings |
 | [EN-031 (#77)](https://github.com/austinthedeveloper/kids-course/issues/77) | P0 | S | Release readiness: known limitations, changelog, privacy notes and release checklist |
 | [EN-032 (#78)](https://github.com/austinthedeveloper/kids-course/issues/78) | P0 | M | Offline use after first load (only if Q-05 says yes) |
+| [Q-11 (#89)](https://github.com/austinthedeveloper/kids-course/issues/89) | P0 | XS | Confirm Azure hosting details: service, subscription, pipeline tool and domain |
+| [EN-033 (#90)](https://github.com/austinthedeveloper/kids-course/issues/90) | P0 | M | Provision Azure static hosting as infrastructure-as-code |
+| [EN-034 (#91)](https://github.com/austinthedeveloper/kids-course/issues/91) | P0 | M | Continuous deployment of main to Azure |
+| [EN-035 (#92)](https://github.com/austinthedeveloper/kids-course/issues/92) | P0 | S | Preview deployment for every pull request |
 | [EN-041 (#98)](https://github.com/austinthedeveloper/kids-course/issues/98) | P0 | M | Release pipeline: gated production deployments, versioning and rollback |
 | [EN-042 (#99)](https://github.com/austinthedeveloper/kids-course/issues/99) | P0 | S | Hosting hardening: security headers, caching, routing and domain |
 
